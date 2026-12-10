@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "project": "techpick",
+  "updatedAt": null,
+  "updatedBy": null,
+  "settings": {
+    "staleDays": 5
+  },
+  "current": 0,
+  "milestones": [
+    {
+      "id": "M0",
+      "title": "Başlangıç",
+      "status": "active",
+      "items": [
+        {
+          "text": "Milestone planı yazıldı",
+          "done": false
+        },
+        {
+          "text": "İlk iş bitti",
+          "done": false
+        }
+      ],
+      "startedAt": "2026-12-10T11:02:22.654Z",
+      "lastProgress": null,
+      "doneAt": null,
+      "retro": ""
+    }
+  ]
+}
